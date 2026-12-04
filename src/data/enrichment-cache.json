@@ -23512,5 +23512,23 @@
     "targetSpecialty": null,
     "relevanceScore": 0.05,
     "estimatedBenefitText": "화장 장려금 지원 (구체적 금액은 지역별 상이)"
+  },
+  "WLF00006822": {
+    "ageMin": 15,
+    "ageMax": 65,
+    "occupationTarget": [
+      "employed",
+      "unemployed",
+      "self-employed"
+    ],
+    "incomeCondition": [
+      "low",
+      "middle-low"
+    ],
+    "householdCondition": null,
+    "genderCondition": null,
+    "targetSpecialty": "disability-severe",
+    "relevanceScore": 0.15,
+    "estimatedBenefitText": "월 최대 40만원 매칭펀드, 연 최대 480만원 지원"
   }
 }
