@@ -23530,5 +23530,73 @@
     "targetSpecialty": "disability-severe",
     "relevanceScore": 0.15,
     "estimatedBenefitText": "월 최대 40만원 매칭펀드, 연 최대 480만원 지원"
+  },
+  "WLF00000776": {
+    "ageMin": null,
+    "ageMax": null,
+    "occupationTarget": null,
+    "incomeCondition": null,
+    "householdCondition": [
+      "family-with-children"
+    ],
+    "genderCondition": null,
+    "targetSpecialty": "disability-severe",
+    "relevanceScore": 0.15,
+    "estimatedBenefitText": "신생아 1명당 일시금 지급"
+  },
+  "WLF00002481": {
+    "ageMin": null,
+    "ageMax": null,
+    "occupationTarget": null,
+    "incomeCondition": null,
+    "householdCondition": null,
+    "genderCondition": null,
+    "targetSpecialty": "veteran",
+    "relevanceScore": 0.1,
+    "estimatedBenefitText": "월 수당 지급"
+  },
+  "WLF00002073": {
+    "ageMin": null,
+    "ageMax": null,
+    "occupationTarget": null,
+    "incomeCondition": null,
+    "householdCondition": [
+      "family-with-children"
+    ],
+    "genderCondition": null,
+    "targetSpecialty": "disability-severe",
+    "relevanceScore": 0.15,
+    "estimatedBenefitText": "신생아 1명당 일시금 지급"
+  },
+  "WLF00000633": {
+    "ageMin": 18,
+    "ageMax": 65,
+    "occupationTarget": [
+      "employed",
+      "unemployed",
+      "self-employed"
+    ],
+    "incomeCondition": [
+      "low",
+      "middle-low"
+    ],
+    "householdCondition": null,
+    "genderCondition": null,
+    "targetSpecialty": "disability-severe",
+    "relevanceScore": 0.18,
+    "estimatedBenefitText": "월 최대 20만원 근로소득장려금"
+  },
+  "WLF00003621": {
+    "ageMin": null,
+    "ageMax": null,
+    "occupationTarget": null,
+    "incomeCondition": null,
+    "householdCondition": [
+      "family-with-children"
+    ],
+    "genderCondition": "female",
+    "targetSpecialty": null,
+    "relevanceScore": 0.65,
+    "estimatedBenefitText": "최대 21일 무료 산모·신생아 건강관리 서비스"
   }
 }
