@@ -23598,5 +23598,16 @@
     "targetSpecialty": null,
     "relevanceScore": 0.65,
     "estimatedBenefitText": "최대 21일 무료 산모·신생아 건강관리 서비스"
+  },
+  "WLF00006679": {
+    "ageMin": null,
+    "ageMax": null,
+    "occupationTarget": null,
+    "incomeCondition": null,
+    "householdCondition": null,
+    "genderCondition": null,
+    "targetSpecialty": "disability-severe",
+    "relevanceScore": 0.15,
+    "estimatedBenefitText": "전동보조기기 보험료 지원"
   }
 }
